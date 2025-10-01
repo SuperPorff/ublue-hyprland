@@ -3,7 +3,7 @@ FROM scratch AS ctx
 COPY build_files /
 
 # Base Image
-FROM ghcr.io/ublue-os/bazzite:stable
+FROM ghcr.io/ublue-os/bazzite-nvidia:latest@sha256:392c8b50bede76079812b9e54b05a6cf3f97ae9611f034af943dc2915663a082
 
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:latest
